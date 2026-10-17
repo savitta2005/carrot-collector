@@ -4,9 +4,12 @@ A cute 2D platformer game developed using **Unity and C#**! 🐰
 
 Help the bunny explore the level, collect carrots, and reach the goal. Enjoy a fun, colorful adventure with simple controls.
 
-## 🎮 Play the Game
+## 🎮 Play Bunny Carrot Quest
 
-**Play Bunny Carrot Quest here:** [Play on itch.io](https://savitta.itch.io/bunny-carrot-quest-game)
+Play the game directly in your browser!
+
+- 🥕 **Play on Unity Play:** [Play Now](https://play.unity.com/en/games/33d6d02c-e23a-4b4f-bfa3-5d9036168433/bunny-carrot-quest)
+- 🐰 **Play on itch.io:** [Play Now](https://savitta.itch.io/bunny-carrot-quest-game)
 
 ## ✨ Features
 
@@ -44,13 +47,6 @@ Help the bunny explore the level, collect carrots, and reach the goal. Enjoy a f
 ## 💻 Source Code
 
 This repository contains the Unity project files for Bunny Carrot Quest, including the assets, packages, and project settings.
-
-## 🎮 Play Bunny Carrot Quest
-
-Play the game directly in your browser!
-
-- 🥕 **Play on Unity Play:** [Play Now](https://play.unity.com/en/games/33d6d02c-e23a-4b4f-bfa3-5d9036168433/bunny-carrot-quest)
-- 🐰 **Play on itch.io:** [Play Now](https://savitta.itch.io/bunny-carrot-quest-game)
   
 ## 👩‍💻 Developer
 
